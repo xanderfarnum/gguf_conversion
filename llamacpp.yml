@@ -1,0 +1,17 @@
+name: llamacpp-all
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - cmake
+  - make
+  - ninja
+  - pkg-config
+  - numpy
+  - scipy
+  - protobuf
+  - sentencepiece
+  - pyyaml
+  - regex
+  - typing_extensions
