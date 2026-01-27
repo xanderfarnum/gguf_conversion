@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+  
+    {
+      "name": "Debug File",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug Module",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/launch_module.py",
+      "args": [
+          "${workspaceFolder}",
+          "${file}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+    }
+  ]
+}
